@@ -33,26 +33,3 @@ Repositório: https://github.com/guilhermeabaoliveira/sentinela-log
 
 ## Executar
 Abra `index.html` no navegador ou use Live Server no VS Code.
-
-## Publicar no GitHub
-Crie um repositório público e execute:
-
-```bash
-git init
-git add .
-git commit -m "chore: estrutura inicial do portfolio"
-git branch -M main
-git remote add origin https://github.com/Mendask/portfolio.git
-git push -u origin main
-```
-
-Após personalizar e revisar os dados, registre outra atualização real:
-
-```bash
-git add .
-git commit -m "feat: adiciona pagina de projetos e dados do perfil"
-git push
-```
-
-## Validação
-Valide `index.html`, `about.html`, `projects.html` e `contact.html` em https://validator.w3.org/.
