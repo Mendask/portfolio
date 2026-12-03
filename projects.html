@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos de Gabriel Gomes Mendes, estudante de Ciência da Computação.">
+    <title>Gabriel Mendes | Projects</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <a class="logo" href="index.html">Gabriel<span>.</span></a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbar">
+            <i class="bx bx-menu"></i>
+        </button>
+
+        <nav class="navbar" id="navbar" aria-label="Navegação principal">
+            <a href="index.html" data-pt="Início" data-en="Home">Home</a>
+            <a href="about.html" data-pt="Sobre" data-en="About">About</a>
+            <a href="projects.html" class="active" data-pt="Projetos" data-en="Projects">Projects</a>
+            <a href="contact.html" data-pt="Contato" data-en="Contact">Contact</a>
+
+            <button class="language-toggle" type="button" aria-label="Alternar idioma">
+                <span class="lang-current">PT</span><span class="language-divider">/</span><span class="lang-next">EN</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section projects" id="projects">
+            <div class="section-heading">
+                <h1 data-pt="Meus <span>projetos</span>" data-en="My <span>projects</span>">Meus <span>projetos</span></h1>
+                <p data-pt="Projetos pessoais e acadêmicos disponíveis publicamente." data-en="Personal and academic projects available publicly.">Projetos pessoais e acadêmicos disponíveis publicamente.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-topline">
+                        <span>01 / PYTHON</span>
+                        <i class="bx bx-shield-quarter"></i>
+                    </div>
+
+                    <div class="project-visual sentinela-visual" aria-hidden="true">
+                        <i class="bx bx-shield-quarter"></i>
+                        <span>SENTINELA<span>LOG</span></span>
+                    </div>
+
+                    <div class="project-info">
+                        <h2>SentinelaLog</h2>
+
+                        <p data-pt="Projeto acadêmico em Python para monitorar acessos a um laboratório fictício, registrar eventos, classificar riscos e sinalizar atividades suspeitas. Conta com auditoria, relatórios, armazenamento local e interface gráfica em Tkinter ou execução pelo terminal."
+                           data-en="An academic Python project that monitors access to a fictional laboratory, records events, classifies risks, and flags suspicious activity. It includes auditing, reports, local storage, and a Tkinter graphical interface or terminal mode.">
+                            Projeto acadêmico em Python para monitorar acessos a um laboratório fictício, registrar eventos, classificar riscos e sinalizar atividades suspeitas. Conta com auditoria, relatórios, armazenamento local e interface gráfica em Tkinter ou execução pelo terminal.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Tkinter</span>
+                            <span>Groq API</span>
+                            <span>File Storage</span>
+                        </div>
+
+                        <a class="project-link" href="https://github.com/guilhermeabaoliveira/sentinela-log" target="_blank" rel="noopener noreferrer">
+                            <span data-pt="Ver repositório" data-en="View repository">Ver repositório</span>
+                            <i class="bx bx-right-arrow-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="projects-github">
+                <a class="btn" href="https://github.com/Mendask" target="_blank" rel="noopener noreferrer" data-pt="Ver perfil completo no GitHub" data-en="View full GitHub profile">Ver perfil completo no GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span class="year"></span> Gabriel Mendes · <a href="mailto:ggm2@cesar.school">ggm2@cesar.school</a></p>
+    </footer>
+
+</body>
+</html>

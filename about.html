@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Gabriel Mendes, desenvolvedor.">
+    <title>Gabriel Mendes | About</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <a class="logo" href="index.html">Gabriel<span>.</span></a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbar">
+            <i class="bx bx-menu"></i>
+        </button>
+
+        <nav class="navbar" id="navbar" aria-label="Navegação principal">
+            <a href="index.html" data-pt="Início" data-en="Home">Home</a>
+            <a href="about.html" class="active" data-pt="Sobre" data-en="About">About</a>
+            <a href="projects.html" data-pt="Projetos" data-en="Projects">Projects</a>
+            <a href="contact.html" data-pt="Contato" data-en="Contact">Contact</a>
+
+            <button class="language-toggle" type="button" aria-label="Alternar idioma">
+                <span class="lang-current">PT</span><span class="language-divider">/</span><span class="lang-next">EN</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section about" id="about">
+            <div class="section-heading">
+                <h1 data-pt="Sobre <span>mim</span>" data-en="About <span>me</span>">Sobre <span>mim</span></h1>
+                <p data-pt="Conheça um pouco da minha jornada." data-en="A little about my journey.">Conheça um pouco da minha jornada.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-img">
+                    <img src="assets/gabriel.webp" alt="Fotografia de Gabriel Mendes">
+                </div>
+
+                <div class="about-content">
+                    <h2 data-pt="Desenvolvedor em evolução" data-en="Developer in progress">Desenvolvedor em evolução</h2>
+
+                    <p data-pt="Me chamo Gabriel Gomes Mendes, sou estudante de Ciência da Computação na CESAR School. Tenho experiência em desenvolvimento de software, solução de problemas por meio da tecnologia, comunicação não violenta e gosto de compreender a lógica por trás dos sistemas.<br><br>Atualmente, desenvolvo meus conhecimentos em Python, JavaScript, C++, HTML e CSS, explorando diferentes possibilidades da programação e colocando o que aprendo em prática por meio de projetos acadêmicos e pessoais.<br><br>Gosto bastante de aprender coisas novas. Valorizo a prática, a troca de conhecimentos e o desenvolvimento de soluções que tenham propósito.<br><br>Estou aberto a conexões, projetos e oportunidades que me permitam aprender, contribuir e crescer na área de tecnologia."
+                        data-en="My name is Gabriel Gomes Mendes, and I'm a Computer Science student at CESAR School. I have experience in software development, solving problems through technology, and nonviolent communication, and I enjoy understanding the logic behind systems.<br><br>I'm currently building my knowledge of Python, JavaScript, C++, HTML, and CSS, exploring different possibilities in programming and putting what I learn into practice through academic and personal projects.<br><br>I really enjoy learning new things. I value hands-on practice, sharing knowledge, and building solutions that have a purpose.<br><br>I'm open to connections, projects, and opportunities that allow me to learn, contribute, and grow in the tech field.">
+                          Me chamo Gabriel Gomes Mendes, sou estudante de Ciência da Computação na CESAR School. Tenho experiência em desenvolvimento de software, solução de problemas por meio da tecnologia, comunicação não violenta e gosto de compreender a lógica por trás dos sistemas.
+                    </p>
+
+                    <h2 data-pt="Minhas habilidades" data-en="My skills">Minhas habilidades</h2>
+
+                    <div class="skills">
+                        <div class="skill">
+                            <div class="skill-label">
+                                <span>HTML</span>
+                                <span>Web</span>
+                            </div>
+                            <div class="bar"><span style="width:88%"></span></div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-label">
+                                <span>CSS</span>
+                                <span>Web</span>
+                            </div>
+                            <div class="bar"><span style="width:82%"></span></div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-label">
+                                <span>JavaScript</span>
+                                <span>Web</span>
+                            </div>
+                            <div class="bar"><span style="width:75%"></span></div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-label">
+                                <span>Python</span>
+                                <span>Programming</span>
+                            </div>
+                            <div class="bar"><span style="width:70%"></span></div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-label">
+                                <span>C++</span>
+                                <span>Programming</span>
+                            </div>
+                            <div class="bar"><span style="width:65%"></span></div>
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="btn" data-pt="Entre em contato" data-en="Get in touch">Entre em contato</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>
+            © <span class="year"></span> Gabriel Mendes.
+            <span data-pt="Todos os direitos reservados." data-en="All rights reserved.">Todos os direitos reservados.</span>
+        </p>
+    </footer>
+
+</body>
+</html>

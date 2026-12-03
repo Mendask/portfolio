@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Gabriel Mendes, desenvolvedor.">
+    <title>Gabriel Mendes | Contact</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <a class="logo" href="index.html">Gabriel<span>.</span></a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbar">
+            <i class="bx bx-menu"></i>
+        </button>
+
+        <nav class="navbar" id="navbar" aria-label="Navegação principal">
+            <a href="index.html" data-pt="Início" data-en="Home">Home</a>
+            <a href="about.html" data-pt="Sobre" data-en="About">About</a>
+            <a href="projects.html" data-pt="Projetos" data-en="Projects">Projects</a>
+            <a href="contact.html" class="active" data-pt="Contato" data-en="Contact">Contact</a>
+
+            <button class="language-toggle" type="button" aria-label="Alternar idioma">
+                <span class="lang-current">PT</span><span class="language-divider">/</span><span class="lang-next">EN</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section contact" id="contact">
+            <div class="section-heading">
+                <h1 data-pt="Fale <span>comigo</span>" data-en="Contact <span>me</span>">Fale <span>comigo</span></h1>
+                <p data-pt="Tem uma ideia ou oportunidade? Vamos conversar." data-en="Have an idea or opportunity? Let's talk.">Tem uma ideia ou oportunidade? Vamos conversar.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-copy">
+                    <h2 data-pt="Vamos construir algo incrível." data-en="Let's build something great.">Vamos construir algo incrível.</h2>
+
+                    <p data-pt="Estou aberto a conversar sobre projetos, oportunidades e colaboração. Você pode me encontrar pelos canais abaixo."
+                       data-en="I'm open to discussing projects, opportunities, and collaborations. You can reach me through the channels below.">
+                        Estou aberto a conversar sobre projetos, oportunidades e colaboração. Você pode me encontrar pelos canais abaixo.
+                    </p>
+
+                    <a class="contact-link" href="mailto:gbiel90@gmail.com"><i class="bx bx-envelope"></i>gbiel90@gmail.com</a>
+                    <a class="contact-link" href="https://www.linkedin.com/in/ggmenda-profile/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i>LinkedIn</a>
+                    <a class="contact-link" href="https://github.com/Mendask" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i> GitHub</a>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <label for="name" data-pt="Nome" data-en="Name">Nome</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required>
+
+                    <label for="email" data-pt="Email" data-en="Email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+
+                    <label for="subject" data-pt="Assunto" data-en="Subject">Assunto</label>
+                    <input id="subject" name="subject" type="text" required>
+
+                    <label for="message" data-pt="Mensagem" data-en="Message">Mensagem</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button class="btn" type="submit" data-pt="Enviar mensagem" data-en="Send message">Enviar mensagem</button>
+                    <small data-pt="O formulário abrirá seu aplicativo de email." data-en="The form will open your email application.">O formulário abrirá seu aplicativo de email.</small>
+                </form>
+
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <p>
+            © <span class="year"></span> Gabriel Mendes.
+            <span data-pt="Todos os direitos reservados." data-en="All rights reserved.">Todos os direitos reservados.</span>
+        </p>
+    </footer>
+
+</body>
+</html>
